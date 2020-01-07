@@ -10,6 +10,8 @@ The client interface can be started with:
 ```
 ./redlure-client.py
 ```
+By default, this will start the client on port 4200.
+
 ## Configuration
 Make changes to `config.py`
 * SSL - Toggle the use of SSL

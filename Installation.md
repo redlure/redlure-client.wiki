@@ -22,3 +22,6 @@ Make changes to `config.py`
 * PORT - Port the client will be served on
 
 If CERT_PATH and KEY_PATH are left with their default values, self-signed certs will be generated and used
+
+## Default Login
+Once you have setup a console and client, you can log into redlure with the username `admin` and the password `redlure`.

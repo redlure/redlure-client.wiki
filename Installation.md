@@ -1,7 +1,7 @@
 # Installing the redlure Client
 The Redlure client is built with Angular7 and requires node package manager to install. To install the client use the following commands:
 ```
-git clone https://github.com/redlure/redlure-front-end.git
+git clone https://github.com/redlure/redlure-client.git
 sudo apt-get install npm
 sudo npm i -g npm@5.8.0
 sudo npm i -g @angular/cli

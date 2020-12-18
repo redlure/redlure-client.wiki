@@ -7,6 +7,14 @@ sudo npm i -g npm@5.8.0
 sudo npm i -g @angular/cli
 cd redlure-client && npm install
 ```
+
+If errors are encountered requiring a newer version of node on the system:
+```
+sudo npm install n -g
+sudo n stable
+sudo npm install
+```
+
 The client interface can be started with:
 ```
 ./redlure-client.py

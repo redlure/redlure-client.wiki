@@ -15,6 +15,8 @@ sudo n stable
 sudo npm install
 ```
 
+Or install NVM to manage node version: https://github.com/nvm-sh/nvm
+
 The client interface can be started with:
 ```
 ./redlure-client.py

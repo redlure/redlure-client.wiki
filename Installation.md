@@ -1,6 +1,6 @@
 # Installing the redlure Client
 The Redlure client is built with Angular7 and requires node package manager to install. To install the client use the following commands:
-```
+```shell
 git clone https://github.com/redlure/redlure-client.git
 sudo apt-get install npm
 sudo npm i -g npm@5.8.0
@@ -8,20 +8,17 @@ sudo npm i -g @angular/cli
 cd redlure-client && npm install
 ```
 
-If errors are encountered requiring a newer version of node on the system:
-```
-sudo npm install n -g
-sudo n stable
-sudo npm install
-```
-
-Or install NVM to manage node version: https://github.com/nvm-sh/nvm
-
 The client interface can be started with:
-```
+```shell
 ./redlure-client.py
 ```
 By default, this will start the client on port 4200.
+
+The most painful part of setting up the client is getting the right version of Node installed. If the command above gives you an error about the minimum required Node version, the most pain-free way I've found to fix this is using [Node Version Manager](https://github.com/nvm-sh/nvm).
+```shell
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+nvm install <required version>
+```
 
 ## Configuration
 Make changes to `config.py`
